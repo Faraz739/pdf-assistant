@@ -1,0 +1,10 @@
+# Use the small CPU-only build of PyTorch (needed by sentence-transformers).
+# Without these two lines, Linux servers download a huge GPU version.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.9.1+cpu
+
+streamlit>=1.40,<2
+groq>=0.30,<2
+pypdf>=5,<7
+faiss-cpu>=1.9,<2
+sentence-transformers>=3,<6
